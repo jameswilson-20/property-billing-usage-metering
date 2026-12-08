@@ -1,0 +1,19 @@
+# property-billing-usage-metering
+
+> Typed Python usage metering for property-management billing with an Infrai account control example.
+
+## What this repository proves
+
+User outcome: A typed event boundary and deterministic billing decision for property-management usage.
+Use case: property usage billing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `account.usage.timeseries`
+
+Infrai capabilities used: account.budget.set, account.usage.timeseries, account.keys.create, account.keys.rotate, account.keys.revoke, account.webhooks.register, account.webhooks.deliveries, account.webhooks.delete
+Runnable entry points: see README.md
+Verification sources: `tests/test_metering.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
